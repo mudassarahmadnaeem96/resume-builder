@@ -1,0 +1,116 @@
+.appContainer {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    background-color: var(--bg-primary);
+}
+
+.mainContent {
+    flex: 1;
+    margin-left: 250px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+@media (min-width: 1024px) {
+    .mainContent {
+        flex-direction: row;
+    }
+}
+
+.editorPane {
+    flex: 1;
+    border-right: 1px solid var(--border-color);
+    background-color: var(--bg-primary);
+    display: flex;
+    flex-direction: column;
+    max-width: 1024px;
+    overflow-y: auto;
+}
+
+.previewPane {
+    flex: 1;
+    background-color: var(--bg-tertiary);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    overflow-y: hidden;
+}
+
+@media (min-width: 1024px) {
+    .editorPane {
+        flex: 0 0 50%;
+    }
+
+    .previewPane {
+        flex: 0 0 50%;
+    }
+}
+
+.paneHeader {
+    padding: 1.5rem;
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.paneHeader h1 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.paneHeader p {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.formsContainer,
+.previewContainer {
+    padding: 1.5rem;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.previewContainer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    overflow-x: auto;
+    padding-bottom: 2rem;
+}
+
+.placeholderCard {
+    background-color: var(--bg-secondary);
+    border: 1px dashed var(--border-color-hover);
+    border-radius: var(--radius-md);
+    padding: 3rem 2rem;
+    text-align: center;
+    color: var(--text-muted);
+    box-shadow: var(--shadow-sm);
+}
+
+.placeholderCard h2 {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.resumePaper {
+    background-color: var(--resume-bg);
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius-sm);
+    width: 100%;
+    max-width: 800px;
+    min-height: 1056px;
+    padding: 2rem;
+    color: var(--resume-text);
+    transform-origin: top center;
+    margin: 0 auto;
+}
